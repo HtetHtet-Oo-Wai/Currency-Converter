@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3"/>
+    <Property name="alwaysOnTop" type="boolean" value="true"/>
+    <Property name="undecorated" type="boolean" value="true"/>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" attributes="0">
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" attributes="0">
+                      <EmptySpace max="-2" attributes="0"/>
+                      <Component id="jPanel1" min="-2" pref="431" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="102" alignment="0" attributes="0">
+                      <EmptySpace min="-2" pref="171" max="-2" attributes="0"/>
+                      <Component id="jButton1" min="-2" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+              <EmptySpace max="32767" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" alignment="1" attributes="0">
+              <EmptySpace max="32767" attributes="0"/>
+              <Component id="jPanel1" min="-2" pref="619" max="-2" attributes="0"/>
+              <EmptySpace max="-2" attributes="0"/>
+              <Component id="jButton1" min="-2" max="-2" attributes="0"/>
+              <EmptySpace min="-2" pref="8" max="-2" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Container class="javax.swing.JPanel" name="jPanel1">
+
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="1" attributes="0">
+                  <EmptySpace max="32767" attributes="0"/>
+                  <Component id="jScrollPane1" min="-2" pref="416" max="-2" attributes="0"/>
+                  <EmptySpace min="-2" pref="203" max="-2" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="1" attributes="0">
+                  <EmptySpace max="32767" attributes="0"/>
+                  <Component id="jScrollPane1" min="-2" pref="602" max="-2" attributes="0"/>
+                  <EmptySpace min="-2" pref="29" max="-2" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Container class="javax.swing.JScrollPane" name="jScrollPane1">
+          <AuxValues>
+            <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+          </AuxValues>
+
+          <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+          <SubComponents>
+            <Component class="javax.swing.JTextArea" name="jTextArea1">
+              <Properties>
+                <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+                  <Color blue="e4" green="b5" red="b7" type="rgb"/>
+                </Property>
+                <Property name="columns" type="int" value="20"/>
+                <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+                  <Font name="Segoe UI" size="12" style="1"/>
+                </Property>
+                <Property name="rows" type="int" value="5"/>
+                <Property name="tabSize" type="int" value="12"/>
+                <Property name="text" type="java.lang.String" value="USD: United States Dollar&#xa;AED: United Arab Emirates Dirham&#xa;AFN: Afghan Afghani&#xa;ALL: Albanian Lek&#xa;ANG: Netherlands Antillean Guilder&#xa;AOA: Angolan Kwanza&#xa;ARS: Argentine Peso&#xa;AUD: Australian Dollar&#xa;AWG: Aruban Florin&#xa;AZN: Azerbaijani Manat&#xa;BAM: Bosnia and Herzegovina Convertible Mark&#xa;BBD: Barbadian Dollar&#xa;BDT: Bangladeshi Taka&#xa;BGN: Bulgarian Lev&#xa;BHD: Bahraini Dinar&#xa;BIF: Burundian Franc&#xa;BMD: Bermudian Dollar&#xa;BND: Brunei Dollar&#xa;BOB: Bolivian Boliviano&#xa;BRL: Brazilian Real&#xa;BSD: Bahamian Dollar&#xa;BTN: Bhutanese Ngultrum&#xa;BWP: Botswana Pula&#xa;BYN: Belarusian Ruble&#xa;BZD: Belize Dollar&#xa;CAD: Canadian Dollar&#xa;CDF: Congolese Franc&#xa;CHF: Swiss Franc&#xa;CLP: Chilean Peso&#xa;CNY: Chinese Yuan&#xa;CZK: Czech Koruna&#xa;COP: Colombian Peso&#xa;CRC: Costa Rican Col&#xf3;n&#xa;CUP: Cuban Peso&#xa;CVE: Cape Verdean Escudo&#xa;DJF: Djiboutian Franc&#xa;DKK: Danish Krone&#xa;DOP: Dominican Peso&#xa;DZD: Algerian Dinar&#xa;EGP: Egyptian Pound&#xa;ERN: Eritrean Nakfa&#xa;ETB: Ethiopian Birr&#xa;EUR: Euro&#xa;FJD: Fijian Dollar&#xa;FKP: Falkland Islands Pound&#xa;FOK: Faroese Kr&#xf3;na&#xa;GBP: British Pound Sterling&#xa;GEL: Georgian Lari&#xa;GGP: Guernsey Pound&#xa;GHS: Ghanaian Cedi&#xa;GIP: Gibraltar Pound&#xa;GMD: Gambian Dalasi&#xa;GNF: Guinean Franc&#xa;GTQ: Guatemalan Quetzal&#xa;GYD: Guyanaese Dollar&#xa;HKD: Hong Kong Dollar&#xa;HNL: Honduran Lempira&#xa;HRK: Croatian Kuna&#xa;HTGL: Haitian Gourde&#xa;HUF: Hungarian Forint&#xa;IDR: Indonesian Rupiah&#xa;ILS: Israeli New Shekel&#xa;IMP: Isle of Man Pound&#xa;INR: Indian Rupee&#xa;IQD: Iraqi Dinar&#xa;IRR: Iranian Rial&#xa;ISK: Icelandic Kr&#xf3;na&#xa;JEP: Jersey Pound&#xa;JMD: Jamaican Dollar&#xa;JOD: Jordanian Dinar&#xa;JPY: Japanese Yen&#xa;KES: Kenyan Shilling&#xa;KGS: Kyrgyzstani Som&#xa;KHR: Cambodian Riel&#xa;KID: Kiribati Dollar&#xa;KMF: Comorian Franc&#xa;KRW: South Korean Won&#xa;KWD: Kuwaiti Dinar&#xa;KYD: Cayman Islands Dollar&#xa;KZT: Kazakhstani Tenge&#xa;LAK: Lao Kip&#xa;LBP: Lebanese Pound&#xa;LKR: Sri Lankan Rupee&#xa;LRD: Liberian Dollar&#xa;LSL: Lesotho Loti&#xa;LYD: Libyan Dinar&#xa;MAD: Moroccan Dirham&#xa;MDL: Moldovan Leu&#xa;MGA: Malagasy Ariary&#xa;MKD: Macedonian Denar&#xa;MMK: Burmese Kyat&#xa;MNT: Mongolian Tugrik&#xa;MOP: Macanese Pataca&#xa;MRU: Mauritanian Ouguiya&#xa;MUR: Mauritian Rupee&#xa;MVR: Maldivian Rufiyaa&#xa;MWK: Malawian Kwacha&#xa;MXN: Mexican Peso&#xa;MYR: Malaysian Ringgit&#xa;MZN: Mozambican Metical&#xa;NAD: Namibian Dollar&#xa;NGN: Nigerian Naira&#xa;NIO: Nicaraguan C&#xf3;rdoba&#xa;NOK: Norwegian Krone&#xa;NPR: Nepalese Rupee&#xa;NZD: New Zealand Dollar&#xa;OMR: Omani Rial&#xa;PAB: Panamanian Balboa&#xa;PEN: Peruvian Nuevo Sol&#xa;PGK: Papua New Guinean Kina&#xa;PHP: Philippine Peso&#xa;PKR: Pakistani Rupee&#xa;PLN: Polish Z&#x142;oty&#xa;PYG: Paraguayan Guarani&#xa;QAR: Qatari Rial&#xa;RON: Romanian Leu&#xa;RSD: Serbian Dinar&#xa;RUB: Russian Ruble&#xa;RWF: Rwandan Franc&#xa;SAR: Saudi Riyal&#xa;SBD: Solomon Islands Dollar&#xa;SCR: Seychellois Rupee&#xa;SDG: Sudanese Pound&#xa;SEK: Swedish Krona&#xa;SGD: Singapore Dollar&#xa;SHP: Saint Helena Pound&#xa;SLE: Sierra Leonean Leone&#xa;SLL: Sierra Leonean Leone&#xa;SOS: Somali Shilling&#xa;SRD: Surinamese Dollar&#xa;SSP: South Sudanese Pound&#xa;STN: S&#xe3;o Tom&#xe9; and Pr&#xed;ncipe Dobra&#xa;SYP: Syrian Pound&#xa;SZL: Swazi Lilangeni&#xa;THB: Thai Baht&#xa;TJS: Tajikistani Somoni&#xa;TMT: Turkmenistani Manat&#xa;TND: Tunisian Dinar&#xa;TOP: Tongan Pa&apos;anga&#xa;TRY: Turkish Lira&#xa;TTD: Trinidad and Tobago Dollar&#xa;TVD: Tuvaluan Dollar&#xa;TWD: New Taiwan Dollar&#xa;TZS: Tanzanian Shilling&#xa;UAH: Ukrainian Hryvnia&#xa;UGX: Ugandan Shilling&#xa;UYU: Uruguayan Peso&#xa;UZS: Uzbekistani Som&#xa;VES: Venezuelan Bol&#xed;var Soberano&#xa;VND: Vietnamese &#x110;&#x1ed3;ng&#xa;VUV: Vanuatu Vatu&#xa;WST: Samoan Tala&#xa;XAF: Central African CFA Franc&#xa;XCD: East Caribbean Dollar&#xa;XDR: Special Drawing Rights&#xa;XOF: West African CFA Franc&#xa;XPF: CFP Franc&#xa;YER: Yemeni Rial&#xa;ZAR: South African Rand&#xa;ZMW: Zambian Kwacha&#xa;ZWL: Zimbabwean Dollar"/>
+                <Property name="margin" type="java.awt.Insets" editor="org.netbeans.beaninfo.editors.InsetsEditor">
+                  <Insets value="[4, 6, 4, 6]"/>
+                </Property>
+              </Properties>
+            </Component>
+          </SubComponents>
+        </Container>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JButton" name="jButton1">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI Historic" size="14" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="CLOSE"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jButton1ActionPerformed"/>
+      </Events>
+    </Component>
+  </SubComponents>
+</Form>

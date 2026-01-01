@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3"/>
+    <Property name="undecorated" type="boolean" value="true"/>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="true"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Component id="jPanel1" alignment="0" max="32767" attributes="0"/>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Component id="jPanel1" alignment="1" max="32767" attributes="0"/>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Container class="javax.swing.JPanel" name="jPanel1">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="f9" green="e0" red="c4" type="rgb"/>
+        </Property>
+      </Properties>
+
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <Group type="103" groupAlignment="1" attributes="0">
+                      <Group type="102" alignment="0" attributes="0">
+                          <EmptySpace min="-2" pref="73" max="-2" attributes="0"/>
+                          <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                              <Group type="102" alignment="0" attributes="0">
+                                  <Group type="103" groupAlignment="0" attributes="0">
+                                      <Component id="jLabel2" alignment="0" min="-2" max="-2" attributes="0"/>
+                                      <Component id="jLabel3" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  </Group>
+                                  <EmptySpace min="-2" pref="56" max="-2" attributes="0"/>
+                                  <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                                      <Component id="jComboBox2" max="32767" attributes="0"/>
+                                      <Component id="jTextField1" alignment="1" min="-2" pref="219" max="-2" attributes="0"/>
+                                  </Group>
+                              </Group>
+                              <Group type="102" alignment="0" attributes="0">
+                                  <Component id="jLabel4" min="-2" max="-2" attributes="0"/>
+                                  <EmptySpace min="-2" pref="100" max="-2" attributes="0"/>
+                                  <Component id="jComboBox1" max="32767" attributes="0"/>
+                              </Group>
+                          </Group>
+                      </Group>
+                      <Group type="102" attributes="0">
+                          <EmptySpace min="-2" pref="53" max="-2" attributes="0"/>
+                          <Component id="jButton1" min="-2" pref="219" max="-2" attributes="0"/>
+                      </Group>
+                  </Group>
+                  <EmptySpace max="32767" attributes="0"/>
+              </Group>
+              <Group type="102" alignment="0" attributes="0">
+                  <EmptySpace min="50" max="32767" attributes="0"/>
+                  <Component id="jButton3" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <Group type="102" attributes="0">
+                  <EmptySpace min="-2" pref="45" max="-2" attributes="0"/>
+                  <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+              </Group>
+              <Group type="102" alignment="1" attributes="0">
+                  <EmptySpace min="-2" pref="31" max="-2" attributes="0"/>
+                  <Component id="jButton2" min="-2" pref="266" max="-2" attributes="0"/>
+                  <EmptySpace pref="39" max="32767" attributes="0"/>
+                  <Component id="jButton4" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace min="-2" pref="29" max="-2" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <Component id="jButton3" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace min="-2" pref="4" max="-2" attributes="0"/>
+                  <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace pref="77" max="32767" attributes="0"/>
+                  <Group type="103" groupAlignment="3" attributes="0">
+                      <Component id="jLabel2" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="jTextField1" alignment="3" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace min="-2" pref="25" max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="3" attributes="0">
+                      <Component id="jLabel3" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="jComboBox2" alignment="3" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace min="-2" pref="29" max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="3" attributes="0">
+                      <Component id="jLabel4" alignment="3" min="-2" max="-2" attributes="0"/>
+                      <Component id="jComboBox1" alignment="3" min="-2" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace min="-2" pref="33" max="-2" attributes="0"/>
+                  <Component id="jButton1" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace min="-2" pref="51" max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="0" attributes="0">
+                      <Component id="jButton2" min="-2" pref="33" max="-2" attributes="0"/>
+                      <Component id="jButton4" min="-2" pref="33" max="-2" attributes="0"/>
+                  </Group>
+                  <EmptySpace min="-2" pref="26" max="-2" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="jLabel1">
+          <Properties>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Times New Roman" size="48" style="0"/>
+            </Property>
+            <Property name="text" type="java.lang.String" value="Currency Converter"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="jLabel2">
+          <Properties>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Times New Roman" size="21" style="0"/>
+            </Property>
+            <Property name="text" type="java.lang.String" value="Amount:"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="jLabel3">
+          <Properties>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Times New Roman" size="21" style="0"/>
+            </Property>
+            <Property name="text" type="java.lang.String" value="From:"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="jLabel4">
+          <Properties>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Times New Roman" size="21" style="0"/>
+            </Property>
+            <Property name="text" type="java.lang.String" value="To:"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JTextField" name="jTextField1">
+          <Properties>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Times New Roman" size="19" style="0"/>
+            </Property>
+          </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jTextField1ActionPerformed"/>
+          </Events>
+        </Component>
+        <Component class="javax.swing.JComboBox" name="jComboBox1">
+          <Properties>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Times New Roman" size="19" style="0"/>
+            </Property>
+            <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+              <StringArray count="161">
+                <StringItem index="0" value="USD"/>
+                <StringItem index="1" value="AED"/>
+                <StringItem index="2" value="AFN"/>
+                <StringItem index="3" value="ALL"/>
+                <StringItem index="4" value="ANG"/>
+                <StringItem index="5" value="AOA"/>
+                <StringItem index="6" value="ARS"/>
+                <StringItem index="7" value="AUD"/>
+                <StringItem index="8" value="AWG"/>
+                <StringItem index="9" value="AZN"/>
+                <StringItem index="10" value="BAM"/>
+                <StringItem index="11" value="BBD"/>
+                <StringItem index="12" value="BDT"/>
+                <StringItem index="13" value="BGN"/>
+                <StringItem index="14" value="BHD"/>
+                <StringItem index="15" value="BIF"/>
+                <StringItem index="16" value="BMD"/>
+                <StringItem index="17" value="BND"/>
+                <StringItem index="18" value="BOB"/>
+                <StringItem index="19" value="BRL"/>
+                <StringItem index="20" value="BSD"/>
+                <StringItem index="21" value="BTN"/>
+                <StringItem index="22" value="BWP"/>
+                <StringItem index="23" value="BYN"/>
+                <StringItem index="24" value="BZD"/>
+                <StringItem index="25" value="CAD"/>
+                <StringItem index="26" value="CDF"/>
+                <StringItem index="27" value="CHF"/>
+                <StringItem index="28" value="CLP"/>
+                <StringItem index="29" value="CNY"/>
+                <StringItem index="30" value="CZK"/>
+                <StringItem index="31" value="COP"/>
+                <StringItem index="32" value="CRC"/>
+                <StringItem index="33" value="CUP"/>
+                <StringItem index="34" value="CVE"/>
+                <StringItem index="35" value="DJF"/>
+                <StringItem index="36" value="DKK"/>
+                <StringItem index="37" value="DOP"/>
+                <StringItem index="38" value="DZD"/>
+                <StringItem index="39" value="EGP"/>
+                <StringItem index="40" value="ERN"/>
+                <StringItem index="41" value="ETB"/>
+                <StringItem index="42" value="EUR"/>
+                <StringItem index="43" value="FJD"/>
+                <StringItem index="44" value="FKP"/>
+                <StringItem index="45" value="FOK"/>
+                <StringItem index="46" value="GBP"/>
+                <StringItem index="47" value="GEL"/>
+                <StringItem index="48" value="GGP"/>
+                <StringItem index="49" value="GHS"/>
+                <StringItem index="50" value="GIP"/>
+                <StringItem index="51" value="GMD"/>
+                <StringItem index="52" value="GNF"/>
+                <StringItem index="53" value="GTQ"/>
+                <StringItem index="54" value="GYD"/>
+                <StringItem index="55" value="HKD"/>
+                <StringItem index="56" value="HN"/>
+                <StringItem index="57" value="HRK"/>
+                <StringItem index="58" value="HTGL"/>
+                <StringItem index="59" value="HUF"/>
+                <StringItem index="60" value="IDR"/>
+                <StringItem index="61" value="ILS"/>
+                <StringItem index="62" value="IMP"/>
+                <StringItem index="63" value="INR"/>
+                <StringItem index="64" value="IQD"/>
+                <StringItem index="65" value="IRR"/>
+                <StringItem index="66" value="ISK"/>
+                <StringItem index="67" value="JEP"/>
+                <StringItem index="68" value="JMD"/>
+                <StringItem index="69" value="JOD"/>
+                <StringItem index="70" value="JPY"/>
+                <StringItem index="71" value="KES"/>
+                <StringItem index="72" value="KGS"/>
+                <StringItem index="73" value="KHR"/>
+                <StringItem index="74" value="KID"/>
+                <StringItem index="75" value="KMF"/>
+                <StringItem index="76" value="KRW"/>
+                <StringItem index="77" value="KWD"/>
+                <StringItem index="78" value="KYD"/>
+                <StringItem index="79" value="KZT"/>
+                <StringItem index="80" value="LAK"/>
+                <StringItem index="81" value="LBP"/>
+                <StringItem index="82" value="LKR"/>
+                <StringItem index="83" value="LRD"/>
+                <StringItem index="84" value="LSL"/>
+                <StringItem index="85" value="LYD"/>
+                <StringItem index="86" value="MAD"/>
+                <StringItem index="87" value="MDL"/>
+                <StringItem index="88" value="MGA"/>
+                <StringItem index="89" value="MKD"/>
+                <StringItem index="90" value="MMK"/>
+                <StringItem index="91" value="MNT"/>
+                <StringItem index="92" value="MOP"/>
+                <StringItem index="93" value="MRU"/>
+                <StringItem index="94" value="MUR"/>
+                <StringItem index="95" value="MVR"/>
+                <StringItem index="96" value="MWK"/>
+                <StringItem index="97" value="MXN"/>
+                <StringItem index="98" value="MYR"/>
+                <StringItem index="99" value="MZN"/>
+                <StringItem index="100" value="NAD"/>
+                <StringItem index="101" value="NGN"/>
+                <StringItem index="102" value="NIO"/>
+                <StringItem index="103" value="NOK"/>
+                <StringItem index="104" value="NPR"/>
+                <StringItem index="105" value="NZD"/>
+                <StringItem index="106" value="OMR"/>
+                <StringItem index="107" value="PAB"/>
+                <StringItem index="108" value="PEN"/>
+                <StringItem index="109" value="PGK"/>
+                <StringItem index="110" value="PHP"/>
+                <StringItem index="111" value="PKR"/>
+                <StringItem index="112" value="PLN"/>
+                <StringItem index="113" value="PYG"/>
+                <StringItem index="114" value="QAR"/>
+                <StringItem index="115" value="RON"/>
+                <StringItem index="116" value="RSD"/>
+                <StringItem index="117" value="RUB"/>
+                <StringItem index="118" value="RWF"/>
+                <StringItem index="119" value="SAR"/>
+                <StringItem index="120" value="SBD"/>
+                <StringItem index="121" value="SCR"/>
+                <StringItem index="122" value="SDG"/>
+                <StringItem index="123" value="SEK"/>
+                <StringItem index="124" value="SGD"/>
+                <StringItem index="125" value="SHP"/>
+                <StringItem index="126" value="SLE"/>
+                <StringItem index="127" value="SLL"/>
+                <StringItem index="128" value="SOS"/>
+                <StringItem index="129" value="SRD"/>
+                <StringItem index="130" value="SSP"/>
+                <StringItem index="131" value="STN"/>
+                <StringItem index="132" value="SYP"/>
+                <StringItem index="133" value="SZL"/>
+                <StringItem index="134" value="THB"/>
+                <StringItem index="135" value="TJS"/>
+                <StringItem index="136" value="TMT"/>
+                <StringItem index="137" value="TND"/>
+                <StringItem index="138" value="TOP"/>
+                <StringItem index="139" value="TRY"/>
+                <StringItem index="140" value="TTD"/>
+                <StringItem index="141" value="TVD"/>
+                <StringItem index="142" value="TWD"/>
+                <StringItem index="143" value="TZS"/>
+                <StringItem index="144" value="UAH"/>
+                <StringItem index="145" value="UGX"/>
+                <StringItem index="146" value="UYU"/>
+                <StringItem index="147" value="UZS"/>
+                <StringItem index="148" value="VES"/>
+                <StringItem index="149" value="VND"/>
+                <StringItem index="150" value="VUV"/>
+                <StringItem index="151" value="WST"/>
+                <StringItem index="152" value="XAF"/>
+                <StringItem index="153" value="XCD"/>
+                <StringItem index="154" value="XDR"/>
+                <StringItem index="155" value="XOF"/>
+                <StringItem index="156" value="XPF"/>
+                <StringItem index="157" value="YER"/>
+                <StringItem index="158" value="ZAR"/>
+                <StringItem index="159" value="ZMW"/>
+                <StringItem index="160" value="ZWL"/>
+              </StringArray>
+            </Property>
+          </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jComboBox1ActionPerformed"/>
+          </Events>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JComboBox" name="jComboBox2">
+          <Properties>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Times New Roman" size="19" style="0"/>
+            </Property>
+            <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+              <StringArray count="161">
+                <StringItem index="0" value="USD"/>
+                <StringItem index="1" value="AED"/>
+                <StringItem index="2" value="AFN"/>
+                <StringItem index="3" value="ALL"/>
+                <StringItem index="4" value="ANG"/>
+                <StringItem index="5" value="AOA"/>
+                <StringItem index="6" value="ARS"/>
+                <StringItem index="7" value="AUD"/>
+                <StringItem index="8" value="AWG"/>
+                <StringItem index="9" value="AZN"/>
+                <StringItem index="10" value="BAM"/>
+                <StringItem index="11" value="BBD"/>
+                <StringItem index="12" value="BDT"/>
+                <StringItem index="13" value="BGN"/>
+                <StringItem index="14" value="BHD"/>
+                <StringItem index="15" value="BIF"/>
+                <StringItem index="16" value="BMD"/>
+                <StringItem index="17" value="BND"/>
+                <StringItem index="18" value="BOB"/>
+                <StringItem index="19" value="BRL"/>
+                <StringItem index="20" value="BSD"/>
+                <StringItem index="21" value="BTN"/>
+                <StringItem index="22" value="BWP"/>
+                <StringItem index="23" value="BYN"/>
+                <StringItem index="24" value="BZD"/>
+                <StringItem index="25" value="CAD"/>
+                <StringItem index="26" value="CDF"/>
+                <StringItem index="27" value="CHF"/>
+                <StringItem index="28" value="CLP"/>
+                <StringItem index="29" value="CNY"/>
+                <StringItem index="30" value="CZK"/>
+                <StringItem index="31" value="COP"/>
+                <StringItem index="32" value="CRC"/>
+                <StringItem index="33" value="CUP"/>
+                <StringItem index="34" value="CVE"/>
+                <StringItem index="35" value="DJF"/>
+                <StringItem index="36" value="DKK"/>
+                <StringItem index="37" value="DOP"/>
+                <StringItem index="38" value="DZD"/>
+                <StringItem index="39" value="EGP"/>
+                <StringItem index="40" value="ERN"/>
+                <StringItem index="41" value="ETB"/>
+                <StringItem index="42" value="EUR"/>
+                <StringItem index="43" value="FJD"/>
+                <StringItem index="44" value="FKP"/>
+                <StringItem index="45" value="FOK"/>
+                <StringItem index="46" value="GBP"/>
+                <StringItem index="47" value="GEL"/>
+                <StringItem index="48" value="GGP"/>
+                <StringItem index="49" value="GHS"/>
+                <StringItem index="50" value="GIP"/>
+                <StringItem index="51" value="GMD"/>
+                <StringItem index="52" value="GNF"/>
+                <StringItem index="53" value="GTQ"/>
+                <StringItem index="54" value="GYD"/>
+                <StringItem index="55" value="HKD"/>
+                <StringItem index="56" value="HN"/>
+                <StringItem index="57" value="HRK"/>
+                <StringItem index="58" value="HTGL"/>
+                <StringItem index="59" value="HUF"/>
+                <StringItem index="60" value="IDR"/>
+                <StringItem index="61" value="ILS"/>
+                <StringItem index="62" value="IMP"/>
+                <StringItem index="63" value="INR"/>
+                <StringItem index="64" value="IQD"/>
+                <StringItem index="65" value="IRR"/>
+                <StringItem index="66" value="ISK"/>
+                <StringItem index="67" value="JEP"/>
+                <StringItem index="68" value="JMD"/>
+                <StringItem index="69" value="JOD"/>
+                <StringItem index="70" value="JPY"/>
+                <StringItem index="71" value="KES"/>
+                <StringItem index="72" value="KGS"/>
+                <StringItem index="73" value="KHR"/>
+                <StringItem index="74" value="KID"/>
+                <StringItem index="75" value="KMF"/>
+                <StringItem index="76" value="KRW"/>
+                <StringItem index="77" value="KWD"/>
+                <StringItem index="78" value="KYD"/>
+                <StringItem index="79" value="KZT"/>
+                <StringItem index="80" value="LAK"/>
+                <StringItem index="81" value="LBP"/>
+                <StringItem index="82" value="LKR"/>
+                <StringItem index="83" value="LRD"/>
+                <StringItem index="84" value="LSL"/>
+                <StringItem index="85" value="LYD"/>
+                <StringItem index="86" value="MAD"/>
+                <StringItem index="87" value="MDL"/>
+                <StringItem index="88" value="MGA"/>
+                <StringItem index="89" value="MKD"/>
+                <StringItem index="90" value="MMK"/>
+                <StringItem index="91" value="MNT"/>
+                <StringItem index="92" value="MOP"/>
+                <StringItem index="93" value="MRU"/>
+                <StringItem index="94" value="MUR"/>
+                <StringItem index="95" value="MVR"/>
+                <StringItem index="96" value="MWK"/>
+                <StringItem index="97" value="MXN"/>
+                <StringItem index="98" value="MYR"/>
+                <StringItem index="99" value="MZN"/>
+                <StringItem index="100" value="NAD"/>
+                <StringItem index="101" value="NGN"/>
+                <StringItem index="102" value="NIO"/>
+                <StringItem index="103" value="NOK"/>
+                <StringItem index="104" value="NPR"/>
+                <StringItem index="105" value="NZD"/>
+                <StringItem index="106" value="OMR"/>
+                <StringItem index="107" value="PAB"/>
+                <StringItem index="108" value="PEN"/>
+                <StringItem index="109" value="PGK"/>
+                <StringItem index="110" value="PHP"/>
+                <StringItem index="111" value="PKR"/>
+                <StringItem index="112" value="PLN"/>
+                <StringItem index="113" value="PYG"/>
+                <StringItem index="114" value="QAR"/>
+                <StringItem index="115" value="RON"/>
+                <StringItem index="116" value="RSD"/>
+                <StringItem index="117" value="RUB"/>
+                <StringItem index="118" value="RWF"/>
+                <StringItem index="119" value="SAR"/>
+                <StringItem index="120" value="SBD"/>
+                <StringItem index="121" value="SCR"/>
+                <StringItem index="122" value="SDG"/>
+                <StringItem index="123" value="SEK"/>
+                <StringItem index="124" value="SGD"/>
+                <StringItem index="125" value="SHP"/>
+                <StringItem index="126" value="SLE"/>
+                <StringItem index="127" value="SLL"/>
+                <StringItem index="128" value="SOS"/>
+                <StringItem index="129" value="SRD"/>
+                <StringItem index="130" value="SSP"/>
+                <StringItem index="131" value="STN"/>
+                <StringItem index="132" value="SYP"/>
+                <StringItem index="133" value="SZL"/>
+                <StringItem index="134" value="THB"/>
+                <StringItem index="135" value="TJS"/>
+                <StringItem index="136" value="TMT"/>
+                <StringItem index="137" value="TND"/>
+                <StringItem index="138" value="TOP"/>
+                <StringItem index="139" value="TRY"/>
+                <StringItem index="140" value="TTD"/>
+                <StringItem index="141" value="TVD"/>
+                <StringItem index="142" value="TWD"/>
+                <StringItem index="143" value="TZS"/>
+                <StringItem index="144" value="UAH"/>
+                <StringItem index="145" value="UGX"/>
+                <StringItem index="146" value="UYU"/>
+                <StringItem index="147" value="UZS"/>
+                <StringItem index="148" value="VES"/>
+                <StringItem index="149" value="VND"/>
+                <StringItem index="150" value="VUV"/>
+                <StringItem index="151" value="WST"/>
+                <StringItem index="152" value="XAF"/>
+                <StringItem index="153" value="XCD"/>
+                <StringItem index="154" value="XDR"/>
+                <StringItem index="155" value="XOF"/>
+                <StringItem index="156" value="XPF"/>
+                <StringItem index="157" value="YER"/>
+                <StringItem index="158" value="ZAR"/>
+                <StringItem index="159" value="ZMW"/>
+                <StringItem index="160" value="ZWL"/>
+              </StringArray>
+            </Property>
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JButton" name="jButton1">
+          <Properties>
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="d0" green="ef" red="ef" type="rgb"/>
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Times New Roman" size="24" style="0"/>
+            </Property>
+            <Property name="text" type="java.lang.String" value="Convert"/>
+          </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jButton1ActionPerformed"/>
+          </Events>
+        </Component>
+        <Component class="javax.swing.JButton" name="jButton2">
+          <Properties>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Times New Roman" size="18" style="0"/>
+            </Property>
+            <Property name="text" type="java.lang.String" value="Long Terms Of Currency-Units"/>
+          </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jButton2ActionPerformed"/>
+          </Events>
+        </Component>
+        <Component class="javax.swing.JButton" name="jButton3">
+          <Properties>
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="66" green="33" red="ff" type="rgb"/>
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" size="12" style="1"/>
+            </Property>
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="ff" green="ff" red="ff" type="rgb"/>
+            </Property>
+            <Property name="text" type="java.lang.String" value="X"/>
+          </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jButton3ActionPerformed"/>
+          </Events>
+        </Component>
+        <Component class="javax.swing.JButton" name="jButton4">
+          <Properties>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI Emoji" size="14" style="1"/>
+            </Property>
+            <Property name="text" type="java.lang.String" value="EXCHANGE RATES"/>
+          </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jButton4ActionPerformed"/>
+          </Events>
+        </Component>
+      </SubComponents>
+    </Container>
+  </SubComponents>
+</Form>
